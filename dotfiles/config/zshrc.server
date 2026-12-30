@@ -1,0 +1,3 @@
+# Server profile shell settings
+export DOTFILES_PROFILE="server"
+alias ports="ss -tulnp"

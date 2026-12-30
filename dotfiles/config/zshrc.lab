@@ -1,0 +1,5 @@
+# Lab profile shell settings
+export DOTFILES_PROFILE="lab"
+alias myip="ip -br a"
+alias listen="ss -tulnp"
+alias cap="sudo tcpdump -i any -nn"

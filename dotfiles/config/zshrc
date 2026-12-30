@@ -1,0 +1,18 @@
+# My Kali Linux Custom Dotfiles ZSH Config
+export EDITOR="vim"
+alias ll='ls -la'
+alias gs='git status'
+
+
+
+if [ -z "${DOTFILES_PROFILE:-}" ] && [ -f "$HOME/.dotfiles_profile" ]; then
+    # shellcheck source=/dev/null
+    source "$HOME/.dotfiles_profile"
+fi
+
+if [ -n "${DOTFILES_PROFILE:-}" ] && [ -f "$HOME/dotfiles/config/zshrc.${DOTFILES_PROFILE}" ]; then
+    # shellcheck source=/dev/null
+    source "$HOME/dotfiles/config/zshrc.${DOTFILES_PROFILE}"
+fi
+
+# Linux Dotfiles Manager Configuration

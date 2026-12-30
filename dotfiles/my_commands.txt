@@ -1,0 +1,52 @@
+    1  cd ~/dotfiles
+    2  ls -la
+    3  cat README.md
+    4  ./install.sh --status
+    5  
+    6  ./test.sh
+    7  ./install.sh --profile developer --dry-run
+    8  cat install.sh
+    9  cat ~/dotfiles/config/zshrc
+   10  ls -la ~/dotfiles/config/zsh/
+   11  ls -la ~/.zshrc ~/.zshenv ~/.zprofile ~/.zlogin ~/.zshrc.pre-oh-my-zsh 2>/dev/null
+   12  cat ~/.zprofile
+   13  cat ~/.profile
+   14  zsh -xlic exit 2>&1 | grep -n -E 'linux-dotfiles-manager|dotfiles|no such file'
+   15  zsh -n ~/.zshrc && echo "ZSH CONFIGURATION OK"
+   16  echo $DOTFILES_PROFILE
+   17  echo "Terminal working"
+   18  cd ~/dotfiles
+   19  ./install.sh --profile developer
+   20  ./install.sh --status
+   21  echo $DOTFILES_PROFILE
+   22  source ~/.zshrc
+   23  echo $DOTFILES_PROFILE
+   24  unset DOTFILES_PROFILE
+   25  source ~/.zshrc
+   26  echo $DOTFILES_PROFILE
+   27  ./install.sh --profile lab
+   28  unset DOTFILES_PROFILE
+   29  source ~/.zshrc
+   30  echo $DOTFILES_PROFILE
+   31  ./install.sh --profile minimal
+   32  unset DOTFILES_PROFILE
+   33  source ~/.zshrc
+   34  echo $DOTFILES_PROFILE
+   35  ./install.sh --profile server
+   36  unset DOTFILES_PROFILE
+   37  source ~/.zshrc
+   38  echo $DOTFILES_PROFILE
+   39  cat ~/.dotfiles_profile
+   40  cd ~/dotfiles
+   41  ./install.sh --profile server
+   42  cd ~/dotfiles
+   43  ls -la
+   44  git log --oneline -n 6
+   45  ./test.sh
+   46  ./install.sh --status
+   47  ./install.sh --profile server --dry-run
+   48  ./install.sh --profile server --config-only
+   49  zsh -ic 'echo "Profile: $DOTFILES_PROFILE"; alias ports'
+   50  ./install.sh --profile lab --config-only
+   51  zsh -ic 'echo "Profile: $DOTFILES_PROFILE"; alias myip listen cap'
+   52  history > my_commands.txt

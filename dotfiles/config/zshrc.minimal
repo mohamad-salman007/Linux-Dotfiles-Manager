@@ -1,0 +1,2 @@
+# Minimal profile shell settings
+export DOTFILES_PROFILE="minimal"

@@ -1,0 +1,4 @@
+# Developer profile shell settings
+export DOTFILES_PROFILE="developer"
+alias gs="git status"
+alias gl="git log --oneline -n 10"
